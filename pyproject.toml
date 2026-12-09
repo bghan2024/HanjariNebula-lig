@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hanjarinebula-lig"
+version = "3.2.1"
+description = "Phenix/CCP4-free universal OpenMM physical co-refinement & explicit hydration engine for protein-ligand-glycan-metal complexes"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Han Byeong-gu", email = "hanbyeonggu@gmail.com" },
+]
+keywords = [
+    "structural-biology",
+    "openmm",
+    "gemmi",
+    "protein-ligand",
+    "refinement",
+    "glycans",
+    "metalloproteins",
+    "covalent-inhibitors",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: Other/Proprietary License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.9",
+    "gemmi>=0.6.0",
+]
+
+[project.optional-dependencies]
+# Note: openmm and pdbfixer are strongly recommended via conda-forge (see environment.yml)
+openmm = [
+    "openmm>=8.0",
+]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+cosmic-distiller = "HanjariFold2_CosmicDistiller_OS_v8:main"
+
+[project.urls]
+Homepage = "https://github.com/bghan2024/HanjariNebula-lig"
+Repository = "https://github.com/bghan2024/HanjariNebula-lig"
+Issues = "https://github.com/bghan2024/HanjariNebula-lig/issues"
+Changelog = "https://github.com/bghan2024/HanjariNebula-lig/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+py-modules = [
+    "HanjariNebulaEngine_OS_v3",
+    "HanjariFold2_CosmicDistiller_OS_v8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

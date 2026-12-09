@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "HanjariNebula Engine OS Suite (HanjariNebula-lig)"
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Han"
+    given-names: "Byeong-gu"
+    email: "hanbyeonggu@gmail.com"
+repository-code: "https://github.com/bghan2024/HanjariNebula-lig"
+url: "https://github.com/bghan2024/HanjariNebula-lig"
+abstract: >-
+  A Phenix-free, CCP4-free, map-free hybrid physical refinement and explicit hydration
+  suite built on OpenMM 8 and GEMMI for macromolecular complexes containing proteins,
+  multiple small-molecule ligands, covalent inhibitors, branched glycans, organometallic
+  cofactors, post-translational modifications, and metal ions.
+keywords:
+  - structural-biology
+  - molecular-mechanics
+  - protein-ligand-refinement
+  - openmm
+  - gemmi
+  - glycosylation
+  - metalloproteins
+  - covalent-inhibitors
+  - drug-discovery
+license-url: "https://github.com/bghan2024/HanjariNebula-lig/blob/main/LICENSE"
+version: "3.2.1"
+date-released: "2026-12-09"

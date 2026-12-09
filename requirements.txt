@@ -1,0 +1,7 @@
+# Core Python dependencies
+# Note: OpenMM and PDBFixer are strongly recommended via conda-forge:
+#   conda install -c conda-forge openmm pdbfixer gemmi numpy scipy
+numpy>=1.22
+scipy>=1.9
+gemmi>=0.6.0
+openmm>=8.0
